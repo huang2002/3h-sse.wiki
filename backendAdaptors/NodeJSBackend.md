@@ -52,6 +52,11 @@ class NodeJSBackend<ResponseType extends NodeJSResponseLike = NodeJSResponseLike
     addResponse(response: ResponseType): void;
 
     /**
+     * Remove a response.
+     */
+    removeResponse(response: ResponseType): void;
+
+    /**
      * Initialize a single response.
      */
     initializeResponse(response: ResponseType): void;
