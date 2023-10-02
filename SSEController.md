@@ -4,12 +4,12 @@
 /**
  * Type of options of {@link SSEController}.
  */
-interface SSEControllerOptions<IntervalTimerId, TimeoutTimerId> {
+interface SSEControllerOptions<BackendType extends BackendAdaptor, IntervalTimerId, TimeoutTimerId> {
     /**
      * Backend adaptor.
      * @default null
      */
-    backendAdaptor?: BackendAdaptor | null;
+    backend?: BackendType | null;
     /**
      * Text used in pinging.
      * @default defaultPingText
@@ -42,17 +42,17 @@ interface SSEControllerOptions<IntervalTimerId, TimeoutTimerId> {
 /**
  * Server-sent event controller class.
  */
-class SSEController<IntervalTimerId = any, TimeoutTimerId = any> {
+class SSEController<BackendType extends BackendAdaptor = BackendAdaptor, IntervalTimerId = any, TimeoutTimerId = any> {
 
     /**
      * Constructor of {@link SSEController}.
      */
-    constructor(options?: SSEControllerOptions<IntervalTimerId, TimeoutTimerId>);
+    constructor(options?: SSEControllerOptions<BackendType, IntervalTimerId, TimeoutTimerId>);
 
     /**
      * Backend adaptor.
      */
-    backendAdaptor: BackendAdaptor | null;
+    backend: BackendType | null;
 
     /**
      * Text used in pinging.

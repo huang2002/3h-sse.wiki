@@ -1,4 +1,4 @@
-# NodeJSAdaptor
+# NodeJSBackend
 
 ```ts
 /**
@@ -11,9 +11,9 @@ interface NodeJSResponseLike {
 }
 
 /**
- * Type of options of {@link NodeJSAdaptor}.
+ * Type of options of {@link NodeJSBackend}.
  */
-interface NodeJSAdaptorOptions<ResponseType extends NodeJSResponseLike> {
+interface NodeJSBackendOptions<ResponseType extends NodeJSResponseLike> {
     /**
      * Response objects.
      * @default []
@@ -29,12 +29,12 @@ interface NodeJSAdaptorOptions<ResponseType extends NodeJSResponseLike> {
 /**
  * Class of NodeJS response adaptors.
  */
-class NodeJSAdaptor<ResponseType extends NodeJSResponseLike = NodeJSResponseLike> implements BackendAdaptor {
+class NodeJSBackend<ResponseType extends NodeJSResponseLike = NodeJSResponseLike> implements BackendAdaptor {
 
     /**
-     * Constructor of {@link NodeJSAdaptor}.
+     * Constructor of {@link NodeJSBackend}.
      */
-    constructor(options?: NodeJSAdaptorOptions<ResponseType>);
+    constructor(options?: NodeJSBackendOptions<ResponseType>);
 
     /**
      * Response objects.

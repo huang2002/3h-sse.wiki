@@ -4,4 +4,4 @@
 - [intervalAdaptor](intervalAdaptor)
 - [SSEController](SSEController)
 - [timeoutAdaptor](timeoutAdaptor)
-- [backendAdaptors/NodeJSAdaptor](NodeJSAdaptor)
+- [backendAdaptors/NodeJSBackend](NodeJSBackend)
